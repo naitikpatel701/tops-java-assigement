@@ -18,7 +18,7 @@ import com.ecommerce.demo.repo.UserRepository;
 @Service
 public class CustomeUSerDetailService implements UserDetailsService{
 
-	@Autowired
+	@Autowired 
 	UserRepository repo;
 
     @Override
